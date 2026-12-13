@@ -1,0 +1,421 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Total SEO 0.18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: es_ES\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: total-seo-shop-demo/src/Addon.php:192
+msgid "%1$s needs the Total SEO plugin (version %2$s or later) to be installed and active. Until then it does nothing."
+msgstr "%1$s necesita el plugin Total SEO (versión %2$s o posterior) instalado y activo. Mientras tanto no hace nada."
+
+#: total-seo-shop-demo/src/Demo.php:79
+msgid "Get the full version"
+msgstr "Obtener la versión completa"
+
+#: total-seo-shop-demo/src/Demo.php:81
+msgid "Demo expired: Total SEO is switched off on this site."
+msgstr "Demo caducada: Total SEO está desactivado en este sitio."
+
+#: total-seo-shop-demo/src/Modules/WooPlus/TaxIdFields.php:29
+msgid "Individual"
+msgstr "Particular"
+
+#: total-seo-shop-demo/src/Modules/WooPlus/TaxIdFields.php:30
+msgid "Self-employed"
+msgstr "Autónomo"
+
+#: total-seo-shop-demo/src/Modules/WooPlus/TaxIdFields.php:31 total-seo-shop-demo/src/Pkg/Shop.php:116
+msgid "Company"
+msgstr "Empresa"
+
+#: total-seo-shop-demo/src/Modules/WooPlus/TaxIdFields.php:36
+msgid "CIF"
+msgstr "CIF"
+
+#: total-seo-shop-demo/src/Modules/WooPlus/TaxIdFields.php:36
+msgid "DNI / NIE"
+msgstr "DNI / NIE"
+
+#: total-seo-shop-demo/src/Modules/WooPlus/TaxIdFields.php:60 total-seo-shop-demo/src/Modules/WooPlus/TaxIdFields.php:112 total-seo-shop-demo/src/Modules/WooPlus/TaxIdFields.php:119 total-seo-shop-demo/src/Modules/WooPlus/TaxIdFields.php:154
+msgid "Customer type"
+msgstr "Tipo de cliente"
+
+#: total-seo-shop-demo/src/Modules/WooPlus/TaxIdFields.php:69 total-seo-shop-demo/src/Modules/WooPlus/TaxIdFields.php:155
+msgid "Tax ID (DNI / NIE / CIF)"
+msgstr "Identificación fiscal (DNI / NIE / CIF)"
+
+#: total-seo-shop-demo/src/Modules/WooPlus/TaxIdFields.php:83
+msgid "The CIF is not valid. Check the letter, the digits and the control character."
+msgstr "El CIF no es válido. Revisa la letra, los dígitos y el carácter de control."
+
+#: total-seo-shop-demo/src/Modules/WooPlus/TaxIdFields.php:84
+msgid "The DNI or NIE is not valid. Check the digits and the letter."
+msgstr "El DNI o NIE no es válido. Revisa los dígitos y la letra."
+
+#: total-seo-shop-demo/src/Modules/WooPlus/TaxIdFields.php:113 total-seo-shop-demo/src/Modules/WooPlus/TaxIdFields.php:120
+msgid "Tax ID"
+msgstr "Identificación fiscal"
+
+#: total-seo-shop-demo/src/Modules/WooPlus/TaxIdFields.php:165
+msgid "The tax ID is not valid. Check the digits and the letter."
+msgstr "La identificación fiscal no es válida. Revisa los dígitos y la letra."
+
+#: total-seo-shop-demo/src/Modules/WooPlus/WooPlus.php:67
+msgid "Buy now"
+msgstr "Comprar ahora"
+
+#: total-seo-shop-demo/src/Modules/WooPlus/WooPlus.php:92
+msgid "Log in to see the price"
+msgstr "Inicia sesión para ver el precio"
+
+#: total-seo-shop-demo/src/Modules/WooPlus/WooPlus.php:142
+msgid "Subtotal"
+msgstr "Subtotal"
+
+#: total-seo-shop-demo/src/Modules/WooPlus/WooPlus.php:146 total-seo-shop-demo/src/Modules/WooPlus/WooPlus.php:164
+msgid "Total"
+msgstr "Total"
+
+#: total-seo-shop-demo/src/Modules/WooPlus/WooPlus.php:157 total-seo-shop-demo/src/Modules/WooPlus/WooPlus.php:198
+msgid "Invoice"
+msgstr "Factura"
+
+#: total-seo-shop-demo/src/Modules/WooPlus/WooPlus.php:158
+msgid "No."
+msgstr "N.º"
+
+#: total-seo-shop-demo/src/Modules/WooPlus/WooPlus.php:159
+msgid "Date"
+msgstr "Fecha"
+
+#: total-seo-shop-demo/src/Modules/WooPlus/WooPlus.php:160
+msgid "Bill to"
+msgstr "Facturar a"
+
+#: total-seo-shop-demo/src/Modules/WooPlus/WooPlus.php:161
+msgid "Description"
+msgstr "Descripción"
+
+#: total-seo-shop-demo/src/Modules/WooPlus/WooPlus.php:162
+msgid "Qty"
+msgstr "Cant."
+
+#: total-seo-shop-demo/src/Modules/WooPlus/WooPlus.php:163
+msgid "Unit price"
+msgstr "Precio unitario"
+
+#: total-seo-shop-demo/src/Modules/WooPlus/WooPlus.php:205
+msgid "Download invoice (PDF)"
+msgstr "Descargar factura (PDF)"
+
+#: total-seo-shop-demo/src/Modules/WooPlus/WooPlus.php:214
+msgid "You are not allowed to do this."
+msgstr "No tienes permiso para hacer esto."
+
+#: total-seo-shop-demo/src/Pkg/Shop.php:92
+msgid "Shop extras: checkout fields, buy now, hide prices, PDF invoices"
+msgstr "Extras de tienda: campos del pago, comprar ahora, ocultar precios, facturas en PDF"
+
+#: total-seo-shop-demo/src/Pkg/Shop.php:93
+msgid "Abandoned cart e-mails for WooCommerce"
+msgstr "E-mails de carritos abandonados para WooCommerce"
+
+#: total-seo-shop-demo/src/Pkg/Shop.php:94
+msgid "Wishlist for WooCommerce"
+msgstr "Lista de deseos para WooCommerce"
+
+#: total-seo-shop-demo/src/Pkg/Shop.php:95
+msgid "Product feed for Google Merchant Center and Meta catalogue"
+msgstr "Feed de productos para Google Merchant Center y el catálogo de Meta"
+
+#: total-seo-shop-demo/src/Pkg/Shop.php:101
+msgid "Shop extras"
+msgstr "Extras de tienda"
+
+#: total-seo-shop-demo/src/Pkg/Shop.php:102 total-seo-shop-demo/src/Pkg/Shop.php:150
+msgid "Abandoned carts"
+msgstr "Carritos abandonados"
+
+#: total-seo-shop-demo/src/Pkg/Shop.php:103 total-seo-shop-demo/src/Pkg/Shop.php:193
+msgid "Wishlist"
+msgstr "Lista de deseos"
+
+#: total-seo-shop-demo/src/Pkg/Shop.php:104 total-seo-shop-demo/src/Pkg/Shop.php:205
+msgid "Product feed"
+msgstr "Feed de productos"
+
+#: total-seo-shop-demo/src/Pkg/Shop.php:113
+msgid "Checkout and catalogue"
+msgstr "Pago y catálogo"
+
+#: total-seo-shop-demo/src/Pkg/Shop.php:114
+msgid "Only active when WooCommerce is installed."
+msgstr "Solo está activo cuando WooCommerce está instalado."
+
+#: total-seo-shop-demo/src/Pkg/Shop.php:116
+msgid "Remove these checkout fields"
+msgstr "Quitar estos campos del pago"
+
+#: total-seo-shop-demo/src/Pkg/Shop.php:116
+msgid "Address line 2"
+msgstr "Línea de dirección 2"
+
+#: total-seo-shop-demo/src/Pkg/Shop.php:116
+msgid "Phone"
+msgstr "Teléfono"
+
+#: total-seo-shop-demo/src/Pkg/Shop.php:116
+msgid "Order notes"
+msgstr "Notas del pedido"
+
+#: total-seo-shop-demo/src/Pkg/Shop.php:117
+msgid "Shorter product URLs: remove the base (/product/) from product addresses"
+msgstr "URLs de producto más cortas: quita la base (/product/) de las direcciones de producto"
+
+#: total-seo-shop-demo/src/Pkg/Shop.php:117
+msgid "Old addresses redirect to the new ones with a 301. A page or post with the same address always wins over a product or category, so give them different names. Bases that contain %product_cat% are not supported. Check the shop after turning this on, and clear the page cache."
+msgstr "Las direcciones antiguas redirigen a las nuevas con un 301. Una página o entrada con la misma dirección gana siempre a un producto o categoría, así que dales nombres distintos. No se admiten bases que contengan %product_cat%. Revisa la tienda tras activarlo y vacía la caché de página."
+
+#: total-seo-shop-demo/src/Pkg/Shop.php:118
+msgid "Shorter category URLs: remove the base (/product-category/)"
+msgstr "URLs de categoría más cortas: quita la base (/product-category/)"
+
+#: total-seo-shop-demo/src/Pkg/Shop.php:119
+msgid "Shorter tag URLs: remove the base (/product-tag/)"
+msgstr "URLs de etiqueta más cortas: quita la base (/product-tag/)"
+
+#: total-seo-shop-demo/src/Pkg/Shop.php:120
+msgid "Shorter brand URLs: remove the base (/brand/)"
+msgstr "URLs de marca más cortas: quita la base (/brand/)"
+
+#: total-seo-shop-demo/src/Pkg/Shop.php:121
+msgid "Make the phone optional"
+msgstr "Hacer opcional el teléfono"
+
+#: total-seo-shop-demo/src/Pkg/Shop.php:122
+msgid "Add a \"Buy now\" button that goes straight to checkout"
+msgstr "Añadir un botón «Comprar ahora» que va directo al pago"
+
+#: total-seo-shop-demo/src/Pkg/Shop.php:123
+msgid "Hide prices and the cart button from visitors who are not logged in"
+msgstr "Ocultar los precios y el botón del carrito a los visitantes que no han iniciado sesión"
+
+#: total-seo-shop-demo/src/Pkg/Shop.php:124
+msgid "Message shown instead (empty = automatic, translated)"
+msgstr "Mensaje que se muestra en su lugar (vacío = automático, traducido)"
+
+#: total-seo-shop-demo/src/Pkg/Shop.php:128
+msgid "Customer tax ID (DNI, NIE, CIF)"
+msgstr "Identificación fiscal del cliente (DNI, NIE, CIF)"
+
+#: total-seo-shop-demo/src/Pkg/Shop.php:129
+msgid "Adds a customer type (individual, self-employed, company) and a tax ID field to the billing address. It is saved with the order, shown in the order, in the customer profile, in My account, in the e-mails and on the PDF invoice."
+msgstr "Añade un tipo de cliente (particular, autónomo, empresa) y un campo de identificación fiscal a la dirección de facturación. Se guarda con el pedido y se muestra en el pedido, en el perfil del cliente, en Mi cuenta, en los e-mails y en la factura en PDF."
+
+#: total-seo-shop-demo/src/Pkg/Shop.php:131
+msgid "Tax ID field"
+msgstr "Campo de identificación fiscal"
+
+#: total-seo-shop-demo/src/Pkg/Shop.php:131
+msgid "Off"
+msgstr "Desactivado"
+
+#: total-seo-shop-demo/src/Pkg/Shop.php:131
+msgid "Optional"
+msgstr "Opcional"
+
+#: total-seo-shop-demo/src/Pkg/Shop.php:131
+msgid "Required"
+msgstr "Obligatorio"
+
+#: total-seo-shop-demo/src/Pkg/Shop.php:132
+msgid "Check Spanish DNI, NIE and CIF numbers when the country is Spain"
+msgstr "Validar los números de DNI, NIE y CIF españoles cuando el país sea España"
+
+#: total-seo-shop-demo/src/Pkg/Shop.php:132
+msgid "Checks the format and the control letter. Other countries are not checked."
+msgstr "Comprueba el formato y la letra de control. Los demás países no se comprueban."
+
+#: total-seo-shop-demo/src/Pkg/Shop.php:136
+msgid "PDF invoices"
+msgstr "Facturas en PDF"
+
+#: total-seo-shop-demo/src/Pkg/Shop.php:137
+msgid "Creates a numbered PDF invoice for each completed order. Check with your accountant that the layout and numbering meet the rules of your country."
+msgstr "Crea una factura en PDF numerada por cada pedido completado. Comprueba con tu gestor que el formato y la numeración cumplen las normas de tu país."
+
+#: total-seo-shop-demo/src/Pkg/Shop.php:139
+msgid "Create PDF invoices"
+msgstr "Crear facturas en PDF"
+
+#: total-seo-shop-demo/src/Pkg/Shop.php:140
+msgid "Number prefix"
+msgstr "Prefijo del número"
+
+#: total-seo-shop-demo/src/Pkg/Shop.php:141
+msgid "Next invoice number"
+msgstr "Próximo número de factura"
+
+#: total-seo-shop-demo/src/Pkg/Shop.php:141
+msgid "Used only when no invoice has been created yet."
+msgstr "Solo se usa cuando aún no se ha creado ninguna factura."
+
+#: total-seo-shop-demo/src/Pkg/Shop.php:142
+msgid "Your business details"
+msgstr "Los datos de tu negocio"
+
+#: total-seo-shop-demo/src/Pkg/Shop.php:142
+msgid "Name, tax ID, address, one per line. They appear at the top of the invoice."
+msgstr "Nombre, identificación fiscal, dirección, uno por línea. Aparecen en la parte superior de la factura."
+
+#: total-seo-shop-demo/src/Pkg/Shop.php:143
+msgid "Footer text"
+msgstr "Texto del pie"
+
+#: total-seo-shop-demo/src/Pkg/Shop.php:144
+msgid "Attach the invoice to the \"order completed\" e-mail"
+msgstr "Adjuntar la factura al correo de «pedido completado»"
+
+#: total-seo-shop-demo/src/Pkg/Shop.php:151
+msgid "Saves the cart of logged-in customers and of visitors who typed their e-mail at checkout, and e-mails them a link to finish the purchase. A completed order cancels the e-mails. Every e-mail has an unsubscribe link. Tell your customers in your privacy policy."
+msgstr "Guarda el carrito de los clientes con sesión iniciada y de los visitantes que escribieron su e-mail al pagar, y les envía un enlace por e-mail para terminar la compra. Un pedido completado cancela los e-mails. Cada e-mail incluye un enlace para darse de baja. Informa a tus clientes en tu política de privacidad."
+
+#: total-seo-shop-demo/src/Pkg/Shop.php:153
+msgid "Also save carts of visitors who are not logged in (e-mail typed at checkout)"
+msgstr "Guardar también los carritos de visitantes sin sesión iniciada (e-mail escrito al pagar)"
+
+#: total-seo-shop-demo/src/Pkg/Shop.php:154
+msgid "Notice under the e-mail field (optional)"
+msgstr "Aviso bajo el campo de e-mail (opcional)"
+
+#: total-seo-shop-demo/src/Pkg/Shop.php:154
+msgid "For example: We may e-mail you if you leave without paying."
+msgstr "Por ejemplo: Podemos enviarte un e-mail si te vas sin pagar."
+
+#: total-seo-shop-demo/src/Pkg/Shop.php:155
+msgid "Minutes without activity before a cart counts as abandoned"
+msgstr "Minutos sin actividad antes de que un carrito se considere abandonado"
+
+#: total-seo-shop-demo/src/Pkg/Shop.php:156
+msgid "Coupons are valid for (days)"
+msgstr "Los cupones son válidos durante (días)"
+
+#: total-seo-shop-demo/src/Pkg/Shop.php:157
+msgid "Delete saved carts after (days)"
+msgstr "Eliminar los carritos guardados después de (días)"
+
+#: total-seo-shop-demo/src/Pkg/Shop.php:161
+msgid "E-mail 1"
+msgstr "E-mail 1"
+
+#: total-seo-shop-demo/src/Pkg/Shop.php:163 total-seo-shop-demo/src/Pkg/Shop.php:173 total-seo-shop-demo/src/Pkg/Shop.php:183
+msgid "Send this e-mail"
+msgstr "Enviar este e-mail"
+
+#: total-seo-shop-demo/src/Pkg/Shop.php:164 total-seo-shop-demo/src/Pkg/Shop.php:174 total-seo-shop-demo/src/Pkg/Shop.php:184
+msgid "Hours after the cart is abandoned"
+msgstr "Horas desde que se abandona el carrito"
+
+#: total-seo-shop-demo/src/Pkg/Shop.php:165 total-seo-shop-demo/src/Pkg/Shop.php:175 total-seo-shop-demo/src/Pkg/Shop.php:185
+msgid "Subject (empty = a ready-made text)"
+msgstr "Asunto (vacío = un texto predefinido)"
+
+#: total-seo-shop-demo/src/Pkg/Shop.php:166 total-seo-shop-demo/src/Pkg/Shop.php:176 total-seo-shop-demo/src/Pkg/Shop.php:186
+msgid "Message (empty = a ready-made text)"
+msgstr "Mensaje (vacío = un texto predefinido)"
+
+#: total-seo-shop-demo/src/Pkg/Shop.php:166 total-seo-shop-demo/src/Pkg/Shop.php:176 total-seo-shop-demo/src/Pkg/Shop.php:186
+msgid "You can use {name}, {items}, {link}, {coupon} and {shop}. Plain text; line breaks are kept."
+msgstr "Puedes usar {name}, {items}, {link}, {coupon} y {shop}. Texto plano; se conservan los saltos de línea."
+
+#: total-seo-shop-demo/src/Pkg/Shop.php:167 total-seo-shop-demo/src/Pkg/Shop.php:177 total-seo-shop-demo/src/Pkg/Shop.php:187
+msgid "Discount coupon in % (0 = none)"
+msgstr "Cupón de descuento en % (0 = ninguno)"
+
+#: total-seo-shop-demo/src/Pkg/Shop.php:171
+msgid "E-mail 2"
+msgstr "E-mail 2"
+
+#: total-seo-shop-demo/src/Pkg/Shop.php:181
+msgid "E-mail 3"
+msgstr "E-mail 3"
+
+#: total-seo-shop-demo/src/Pkg/Shop.php:194
+msgid "Adds a heart to products. Put [tseo_wishlist] on a page to show the saved products. It works with the page cache: the list is loaded by the browser."
+msgstr "Añade un corazón a los productos. Pon [tseo_wishlist] en una página para mostrar los productos guardados. Funciona con la caché de página: la lista la carga el navegador."
+
+#: total-seo-shop-demo/src/Pkg/Shop.php:196
+msgid "Show the heart on product lists"
+msgstr "Mostrar el corazón en los listados de productos"
+
+#: total-seo-shop-demo/src/Pkg/Shop.php:197
+msgid "Show the heart on the product page"
+msgstr "Mostrar el corazón en la página de producto"
+
+#: total-seo-shop-demo/src/Pkg/Shop.php:198
+msgid "Heart colour"
+msgstr "Color del corazón"
+
+#: total-seo-shop-demo/src/Pkg/Shop.php:199
+msgid "ID of the wishlist page (optional)"
+msgstr "ID de la página de la lista de deseos (opcional)"
+
+#: total-seo-shop-demo/src/Pkg/Shop.php:199
+msgid "Adds a \"View wishlist\" link on the product page. The ID is in the address when you edit the page."
+msgstr "Añade un enlace \"Ver lista de deseos\" en la página de producto. El ID aparece en la dirección cuando editas la página."
+
+#: total-seo-shop-demo/src/Pkg/Shop.php:206
+msgid "A feed for Google Merchant Center and the Meta catalogue (Facebook and Instagram shops), at /total-seo-feed.xml on your site. It is built once a day and when a product changes, never while a visitor waits."
+msgstr "Un feed para Google Merchant Center y el catálogo de Meta (tiendas de Facebook e Instagram), en /total-seo-feed.xml en tu sitio. Se genera una vez al día y cuando cambia un producto, nunca mientras un visitante espera."
+
+#: total-seo-shop-demo/src/Pkg/Shop.php:208
+msgid "Condition"
+msgstr "Estado"
+
+#: total-seo-shop-demo/src/Pkg/Shop.php:208
+msgid "New"
+msgstr "Nuevo"
+
+#: total-seo-shop-demo/src/Pkg/Shop.php:208
+msgid "Refurbished"
+msgstr "Reacondicionado"
+
+#: total-seo-shop-demo/src/Pkg/Shop.php:208
+msgid "Used"
+msgstr "Usado"
+
+#: total-seo-shop-demo/src/Pkg/Shop.php:209
+msgid "Brand"
+msgstr "Marca"
+
+#: total-seo-shop-demo/src/Pkg/Shop.php:209
+msgid "A taxonomy or attribute name (for example product_brand or pa_marca), or a fixed brand name. Empty uses the site name."
+msgstr "El nombre de una taxonomía o atributo (por ejemplo product_brand o pa_marca), o un nombre de marca fijo. Si está vacío, se usa el nombre del sitio."
+
+#: total-seo-shop-demo/src/Pkg/Shop.php:210
+msgid "Custom field that holds the GTIN / EAN (optional)"
+msgstr "Campo personalizado que contiene el GTIN / EAN (opcional)"
+
+#: total-seo-shop-demo/src/Pkg/Shop.php:211
+msgid "Google product category (optional)"
+msgstr "Categoría de producto de Google (opcional)"
+
+#: total-seo-shop-demo/src/Pkg/Shop.php:211
+msgid "Number or full name from the Google list, applied to every product."
+msgstr "Número o nombre completo de la lista de Google, aplicado a todos los productos."
+
+#: total-seo-shop-demo/src/Pkg/Shop.php:212
+msgid "Include products that are out of stock"
+msgstr "Incluir los productos agotados"
+
+#: total-seo-shop-demo/src/Demo.php:85
+#, php-format
+msgid "Total SEO demo: %d day left."
+msgid_plural "Total SEO demo: %d days left."
+msgstr[0] "Demo de Total SEO: queda %d día."
+msgstr[1] "Demo de Total SEO: quedan %d días."
+
